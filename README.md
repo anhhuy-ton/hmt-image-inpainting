@@ -2,7 +2,15 @@
 
 PyTorch code for my thesis on image inpainting: filling in the missing parts of an image. HMT builds on [CMT (Continuously Masked Transformer, ICCV 2023)](https://github.com/keunsoo-ko/CMT) and adds Mamba layers to its transformer. It is trained and evaluated on CelebA-HQ faces at 256×256.
 
-[Sample outputs](https://github.com/anhhuy-ton/thesis-web-ui/blob/main/src/assets/samples/00001.png) (masked input, ground truth, HMT) · [Web demo source](https://github.com/anhhuy-ton/thesis-web-ui)
+[Web demo source](https://github.com/anhhuy-ton/thesis-web-ui)
+
+## Examples
+
+Left to right: masked input, original image, HMT output.
+
+<img src="samples/hmt/examples.png" width="600" alt="Four CelebA-HQ faces, each shown masked, as the original, and as filled in by HMT">
+
+Faces are filled in convincingly, but fine detail such as the cap logo in the last row can come out distorted. [See more examples](https://github.com/anhhuy-ton/thesis-web-ui/blob/main/src/assets/samples/00001.png).
 
 ## Results
 
